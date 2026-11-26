@@ -26,7 +26,7 @@ _All notes concatenated and hyperlinked. Exceptions include any external books o
       - [Mathematical Descriptions of Models A and G](#models-models-a-g-mathematical-descriptions-of-models-a-and-g)
       - [Model A Function Dichotomy Archive](#models-models-a-g-model-a-function-dichotomy-archive)
       - [Models-A-G](#models-models-a-g-models-a-g)
-  - *Model-V*
+  - *Model-V*[]()
 	  - [A Mathematical Description of Model V](#models-model-v-a-mathematical-description-of-model-v)
 	  - [Block (Information) Dichotomy Archive](#models-model-v-block-information-dichotomy-archive)
 	  - [Block (Information) Dichotomies - All Affine Structures](#models-models-v-block-information-dichotomies---all-affine-structures)
@@ -110,8 +110,8 @@ _All notes concatenated and hyperlinked. Exceptions include any external books o
 
 |   #    |         Model          |                              Acting Group                              | Transitive?  | Permutation Group Code |                          Orbits (Cosets of …)                          |   Regular?   |     Basepoint Stabiliser     |
 | :----: | :--------------------: | :--------------------------------------------------------------------: | :----------: | :--------------------: | :--------------------------------------------------------------------: | :----------: | :--------------------------: |
-| **1**  | **Model A (Standard)** |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             | $\checkmark$ |        $8T_{9}$        |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             |   $\times$   |         $\{ e, k \}$         |
-| **2**  | **Model V (Standard)** |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             | $\checkmark$ |        $8T_{9}$        |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             |   $\times$   |         $\{ e, m \}$         |
+| **1**  | **Model A (Canonical)** |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             | $\checkmark$ |        $8T_{9}$        |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             |   $\times$   |         $\{ e, k \}$         |
+| **2**  | **Model V (Canonical)** |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             | $\checkmark$ |        $8T_{9}$        |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             |   $\times$   |         $\{ e, m \}$         |
 | **3**  |     **Model A/U1**     |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             |   $\times$   |        **N/A**         |        $\text{Democratic/Aristocratic} \cong \mathbb{Z}_{2}^3$         |   $\times$   |           **N/A**            |
 | **4**  |     **Model A/U2**     |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             |   $\times$   |        **N/A**         |                 $\text{Questim/Declatim} \cong D_{4}$                  |   $\times$   |           **N/A**            |
 | **5**  |     **Model A/U3**     |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             |   $\times$   |        **N/A**         |   $\text{Process/Result} \cong \mathbb{Z}_{2} \times \mathbb{Z}_{4}$   |   $\times$   |           **N/A**            |
