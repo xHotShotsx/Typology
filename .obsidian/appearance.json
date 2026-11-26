@@ -1,5 +1,6 @@
 {
   "cssTheme": "Sparkling Night",
   "theme": "system",
-  "enabledCssSnippets": []
+  "enabledCssSnippets": [],
+  "showRibbon": true
 }

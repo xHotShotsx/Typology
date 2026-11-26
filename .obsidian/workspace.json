@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "Classification of Models"
             }
+          },
+          {
+            "id": "90487195f7ca4504",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.1"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -226,7 +239,7 @@
       "enhanced-pdf-export:Export active Markdown to PDF": false
     }
   },
-  "active": "3034c5e1cf375992",
+  "active": "90487195f7ca4504",
   "lastOpenFiles": [
     "content/Master Document.md",
     "content/Models/Classification of Models.md",
