@@ -26,7 +26,7 @@ _All notes concatenated and hyperlinked. Exceptions include any external books o
       - [Mathematical Descriptions of Models A and G](#models-models-a-g-mathematical-descriptions-of-models-a-and-g)
       - [Model A Function Dichotomy Archive](#models-models-a-g-model-a-function-dichotomy-archive)
       - [Models-A-G](#models-models-a-g-models-a-g)
-  - *Model-V*[]()
+  - *Model-V*()
 	  - [A Mathematical Description of Model V](#models-model-v-a-mathematical-description-of-model-v)
 	  - [Block (Information) Dichotomy Archive](#models-model-v-block-information-dichotomy-archive)
 	  - [Block (Information) Dichotomies - All Affine Structures](#models-models-v-block-information-dichotomies---all-affine-structures)
