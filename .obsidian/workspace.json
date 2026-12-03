@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/Master Document.md",
+                "file": "content/A Glossary for Elemental Notation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Master Document"
+              "title": "A Glossary for Elemental Notation"
             }
           }
         ]
@@ -228,8 +228,11 @@
   },
   "active": "3034c5e1cf375992",
   "lastOpenFiles": [
-    "content/Models/Classification of Models.md",
+    "content/Models/Model-W/Function Dichotomies (Model-W).md",
+    "content/Models/Model-W/Dichotomy Classifications (Modern Tencer-Minaev).md",
+    "content/Models/Model-W/Model-W.md",
     "content/Master Document.md",
+    "content/Models/Classification of Models.md",
     "content/Machine Translations/Books/Semyon Churyumov/Smile of the Cheshire Cat/Chapter 4.md",
     "content/Partition Spaces/Dichotomies/Classification of Orbital-Respecting Dichotomy Systems.md",
     "content/Partition Spaces/Dichotomies/TIM Octads Archive.md",
@@ -238,7 +241,6 @@
     "content/Intertype Relations/A Representation-Theoretic Framework for Intertype Relations in Socionics.md",
     "content/Models/Models-A-G/Injections - Model A and Model G Charge Systems.md",
     "content/Models/Model-V/Block (Information) Dichotomies - All Affine Structures.md",
-    "content/Models/Model-W/Model-W.md",
     "content/Partition Spaces/Dichotomies/Tencer-Minaev/Dichotomy Table (Tencer-Minaev).md",
     "content/Partition Spaces/Dichotomies/Hybrid Dichotomy System.md",
     "content/A Glossary for Elemental Notation.md",
@@ -255,8 +257,6 @@
     "content/Models/Models-A-G/Energetic Dimensionality (ED) - A Proposal.md",
     "content/Models/Models-A-G/All Model A Affine Structures.md",
     "content/Models/Models-A-G/A Potential Third Dimensionality Metric for Model-A.md",
-    "content/Partition Spaces/Partition Spaces.md",
-    "content/Partition Spaces/Tetrachotomies/Reinin/Tetrachotomy Table (Reinin).md",
     "content/Images/Tetrachotomies/Reinin/2.png",
     "content/Images/Logo/4-cube.png",
     "content/docs/images/giscus-results.png",
