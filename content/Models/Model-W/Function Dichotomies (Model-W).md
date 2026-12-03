@@ -32,4 +32,4 @@
   <div class="spacer"><br><small></small></div>
 </div>
 
-<script src="/modelw.js" defer></script>
+<script src="modelw.js" defer></script>
