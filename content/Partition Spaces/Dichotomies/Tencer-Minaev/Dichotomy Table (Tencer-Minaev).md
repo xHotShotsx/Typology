@@ -210,7 +210,7 @@ $$ \mathfrak{d}(t) := \begin{cases} 0, \quad \text{if } t \in \mathfrak{d}_{0}, 
 We fix the sociotype ILE as the reference element and identify it with the zero vector. Accordingly, for every dichotomy $\mathfrak{d}$, the assignment of values for $0$ and $1$ is chosen so that $\mathfrak{d}(\mathrm{ILE}) = 0$. All trait values and vector representations are therefore understood relative to this basepoint. Under this convention, every type $t \in T$ is represented by a binary vector encoding its deviation from the ILE across the fixed dichotomy system.
 
 ## Orbital / Ordinal Octads ($\mathcal{O}$)
-> [octad-v]
+> [!octad-v]
 > ### Vector Octads ($V$)
 > 
 > #### Valid / Null ($V_{1}$)
@@ -242,7 +242,7 @@ We fix the sociotype ILE as the reference element and identify it with the zero 
 > $V_{4,1}^T = \{ \mathrm{SEI}, \mathrm{ESE}, \mathrm{LSI}, \mathrm{SLE}, \mathrm{ILI}, \mathrm{LIE}, \mathrm{EII}, \mathrm{IEE} \}$  
 > $V_{4,1}^{\mathcal{E}} = \{ \mathrm{Si^-}, \mathrm{Fe^+}, \mathrm{Ti^+}, \mathrm{Se^-}, \mathrm{Ni^-}, \mathrm{Te^+}, \mathrm{Fi^+}, \mathrm{Ne^-} \}$  
 
-> [octad-c]
+> [!octad-c]
 > ### Converse Octads ($C$)
 >
 >#### Irrational / Rational ($C_1$)
