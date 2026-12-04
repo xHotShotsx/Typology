@@ -278,7 +278,7 @@ We fix the sociotype ILE as the reference element and identify it with the zero 
 > $V_{4,1}^{\mathcal{E}} = \{ \mathrm{Si^-}, \mathrm{Ti^-}, \mathrm{Fe^-}, \mathrm{Se^-}, \mathrm{Ni^-}, \mathrm{Fi^-}, \mathrm{Te^-}, \mathrm{Ne^-} \}$  
 
 ## Wall / Cardinal / Non-Orbital Octads ($W_{14}$)
-> [octad-a]
+> [!octad-a]
 > ### Aristocratic Octads ($A$)
 > 
 > #### Imaginative / Concrete ($A_1$)
@@ -313,7 +313,7 @@ We fix the sociotype ILE as the reference element and identify it with the zero 
 > $A_{4,1}^T = \{ \mathrm{ESE}, \mathrm{LII}, \mathrm{SEE}, \mathrm{ILI}, \mathrm{LSE}, \mathrm{EII}, \mathrm{IEE}, \mathrm{SLI} \}$  
 > $A_{4,1}^{\mathcal{E}} = \{ \mathrm{Fe^+}, \mathrm{Ti^-}, \mathrm{Se^+}, \mathrm{Ni^-}, \mathrm{Te^-}, \mathrm{Fi^+}, \mathrm{Ne^-}, \mathrm{Si^+} \}$  
 
-> [octad-d]
+> [!octad-d]
 > ### Democratic Octads ($D$)
 > 
 > #### Conceptual / Experiential ($D_1$)
