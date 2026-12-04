@@ -11,14 +11,12 @@
             "id": "3034c5e1cf375992",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "openapi-view",
               "state": {
-                "file": "Vault.md",
-                "mode": "source",
-                "source": false
+                "file": "package-lock.json"
               },
-              "icon": "lucide-file",
-              "title": "Vault"
+              "icon": "circle-dot",
+              "title": "OpenAPI View: package-lock.json"
             }
           }
         ]
@@ -226,11 +224,14 @@
       "enhanced-pdf-export:Export active Markdown to PDF": false
     }
   },
-  "active": "e75c4be0d753a7b0",
+  "active": "3034c5e1cf375992",
   "lastOpenFiles": [
-    "Pasted image 20261204020447.png",
-    "Test.md",
+    "package.json",
+    "Pasted image 20260303231426.png",
     "Vault.md",
+    "quartz.layout.ts",
+    "Test.md",
+    "Pasted image 20261204020447.png",
     "package-lock.json",
     "content/A Glossary for Elemental Notation.md",
     "assets/symbols/TIM/IEE.svg~",
@@ -241,7 +242,6 @@
     "assets/symbols/TIM/SEE.svg~",
     "assets/symbols/TIM/ILI.svg~",
     "assets/symbols/TIM/LIE.svg~",
-    "assets/symbols/TIM/ESE.svg~",
     "assets/symbols/TIM/SLI.svg",
     "assets/symbols/TIM/SLE.svg",
     "assets/symbols/TIM/SEI.svg",
@@ -250,8 +250,6 @@
     "assets/symbols/TIM/LSE.svg",
     "assets/symbols/TIM/LII.svg",
     "assets/symbols/TIM/LIE.svg",
-    "assets/symbols/TIM/ILI.svg",
-    "assets/symbols/TIM/ILE.svg",
     "content/Master Document.md",
     "content/Models/Models-A-G/Injections - Model A and Model G Charge Systems.md",
     "content/Models/Models-A-G/Injections - Function Dichotomies to TIM Tetrachotomies.md",
