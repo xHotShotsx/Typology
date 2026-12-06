@@ -18180,13 +18180,15 @@ Total XNOR mappings written: 112
 
 <a id="partition-spaces-hexadecachotomies-table-of-tim-symbols"></a>
 
+### TAB
+
 |       |    **α**     |    **β**     |    **γ**     |    **δ**     |
 | :---: | :----------: | :----------: | :----------: | :----------: |
 | **N** | ![[ILE.svg]] | ![[IEI.svg]] | ![[ILI.svg]] | ![[IEE.svg]] |
 | **T** | ![[LII.svg]] | ![[LSI.svg]] | ![[LIE.svg]] | ![[LSE.svg]] |
 | **S** | ![[SEI.svg]] | ![[SLE.svg]] | ![[SEE.svg]] | ![[SLI.svg]] |
-|       |              |              |              |              |
 | **F** | ![[ESE.svg]] | ![[EIE.svg]] | ![[ESI.svg]] | ![[EII.svg]] |
+
 ---
 
 
