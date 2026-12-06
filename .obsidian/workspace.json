@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/A Glossary for Elemental Notation.md",
+                "file": "content/Models/Models-A-G/Mathematical Descriptions of Models A and G.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "A Glossary for Elemental Notation"
+              "title": "Mathematical Descriptions of Models A and G"
             }
           }
         ]
@@ -228,8 +228,11 @@
   },
   "active": "3034c5e1cf375992",
   "lastOpenFiles": [
-    "content/Master Document.md",
+    "content/Models/Models-A-G/Model A Function Dichotomy Archive.md",
+    "content/Models/Models-A-G/All Model A Affine Structures.md",
+    "content/Models/Models-A-G/A Potential Third Dimensionality Metric for Model-A.md",
     "content/A Glossary for Elemental Notation.md",
+    "content/Master Document.md",
     "content/Partition Spaces/Hexadecachotomies/Table of TIM Symbols.md",
     "content/A Mathematical Glossary of the Socion.md",
     "content/Models/Models-A-G/Injections - Model A and Model G Charge Systems.md",
@@ -262,10 +265,7 @@
     "content/Models/Models-A-G/Element (Information) Dichotomy Archive.md",
     "content/Models/Models-A-G/Element (Information) Dichotomies - All Affine Structures.md",
     "content/Models/Models-A-G/Element (Information) Dichotomies.md",
-    "content/Models/Models-A-G/All Model A Affine Structures.md",
-    "content/Models/Models-A-G/A Potential Third Dimensionality Metric for Model-A.md",
     "content/Models/Classification of Models.md",
-    "content/Models/Models-A-G/Model A Function Dichotomy Archive.md",
     "content/Partition Spaces/Socion Division Hierarchy.md",
     "content/Partition Spaces/Dichotomies/TIM Dichotomy Index.md",
     "content/Partition Spaces/Dichotomies/Tencer-Minaev/Dichotomy Table (Tencer-Minaev).md",
