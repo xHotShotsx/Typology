@@ -18179,9 +18179,9 @@ Total XNOR mappings written: 112
 ---
 
 
-<a id="partition-spaces-hexadecachotomies-table-of-tim-symbols"></a>
+<a id="partition-spaces-hexadecachotomies-table-of-proposed-tim-symbols"></a>
 
-### Table of TIM Symbols
+### Table of Proposed TIM Symbols
 
 |               |  **Alpha**   |   **Beta**   |  **Gamma**   |  **Delta**   |
 | :-----------: | :----------: | :----------: | :----------: | :----------: |
