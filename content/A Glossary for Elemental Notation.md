@@ -1,12 +1,11 @@
-# Orbital Traits
 
 1. $\text{st(X) / dy(X)}$ = Static Element / Dynamic Element  
 2. $\text{(X)}\exists \text{ / } \text{(X)}\forall$ = Democratic Element / Aristocratic Element
-3. $\text{?(X) / !(X)}$ = Questim Element / Declatim Element
+3. $\text{?(X) / !(X)} \text{ or Q(X) / D(X)}$ = Questim Element / Declatim Element
 4. $\text{P(X) / J(X)}$ = Irrational Element / Rational Element
 5. $\text{(X)e / (X)i}$ = Extroverted Element / Introverted Element
 6. $\circlearrowright\text{(X)} \text{ / } \circlearrowleft\text{(X)}$ = Process Element / Result Element
-7. $\text{X}^{+} \text{ / } \text{X}^{-}$ = Positivist Element / Negativist Element
+7. $\text{X}[+] \text{ / } \text{X}[-] \text{ or } \text{X}^{+} \text{ / } \text{X}^{-}$ = Positivist Element / Negativist Element
 
 # Tetradic Elements
 ## Aspect / Faculty / Domain / Macro Element
@@ -42,7 +41,7 @@ $\text{X} \backslash \text{Y}$ = Ordered vertical block.
 $\text{X}_{\text{max}}$ = Element is 'Base' in Model-A or main agenda.  
 $\text{X}_\text{min}$ = Element is 'Vulnerable' in Model-A, or conflict element.
 
-# Continuous Socionics (V. Talanov)
+# Quantitative Socionics (V. Talanov)
 
 $\text{X}_\text{max}$ = "Most" or "excess" of this element. Could also be used to denote the 'Base' position in Model A. In the context of dichotomy traits, this could also be deployed in a similar fashion.   
 $\text{X}_\text{min}$ = "Least" or "deficiency" of this element. Could also be used to denote the 'Vulnerable' position in Model A. In the context of dichotomy traits, this could also be deployed in a similar fashion.  
