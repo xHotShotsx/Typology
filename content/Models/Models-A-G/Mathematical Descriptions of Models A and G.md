@@ -6,7 +6,7 @@ The transitive permutation group $8T_{9}$ is the 9th transitive subgroup of the 
 
 In Model A, we have a set $F_{MA}$ of 8 functions (labelled points) and a set 
 
-$$I = \{ \mathrm{Ne}, \mathrm{Si}, \mathrm{Fe}, \mathrm{Ti}, \mathrm{Se}, \mathrm{Ni}, \mathrm{Te}, \mathrm{Fi} \}$$
+$$I = \{ \mathrm{Ne}, \mathrm{Si}, \mathrm{Fe}, \mathrm{Ti}, \mathrm{Se}, \mathrm{Ni}, \mathrm{Te}, \mathrm{Fi} \}, \{ ![[Ni.svg]] \}$$
 
 of 8 information metabolism elements (IMEs) occupying $F_{MA}$. The group which comprises the classical intertype relations $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$ acts on functions transitively by permuting them in specific ways depending on the action applied (i.e. the relationship that acts on Model A by permuting its set of functions). For instance, the kindred relationship $k \in \mathbb{S}$ exchanges functions 2 and 4, but also functions 6 and 8. Therefore, we can denote this as $(2,4)(6,8)$. An order 4 relationship like the supervisee $s \in \mathbb{S}$ shifts functions 1-4 as well as functions 5-8, cyclically, which can be expressed as $(1,2,3,4)(5,6,7,8)$. 
 
