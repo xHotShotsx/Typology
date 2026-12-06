@@ -23488,7 +23488,7 @@ $\mathrm{ant}(\text{IJ})$ = Anti-Balanced-Stable {Extroverted, Irrational, Dynam
 $\mathrm{ant}$ is not exclusively for use when describing tetrads or quaternions, and may be deployed when describing elements belonging to a different partition space, such as dyads, for example, where instead of inverting 3 dichotomy traits, you invert all 7 of them.  
 
 # Monadic Elements
-## Table of TIM Symbols
+## Table of Proposed TIM Symbols
 
 |               |  **Alpha**   |   **Beta**   |  **Gamma**   |  **Delta**   |
 | :-----------: | :----------: | :----------: | :----------: | :----------: |
