@@ -13,10 +13,10 @@
             "state": {
               "type": "openapi-view",
               "state": {
-                "file": "package-lock.json"
+                "file": "package.json"
               },
               "icon": "circle-dot",
-              "title": "OpenAPI View: package-lock.json"
+              "title": "OpenAPI View: package.json"
             }
           }
         ]
@@ -226,13 +226,13 @@
   },
   "active": "3034c5e1cf375992",
   "lastOpenFiles": [
+    "package-lock.json",
     "package.json",
     "Pasted image 20260303231426.png",
     "Vault.md",
     "quartz.layout.ts",
     "Test.md",
     "Pasted image 20261204020447.png",
-    "package-lock.json",
     "content/A Glossary for Elemental Notation.md",
     "assets/symbols/TIM/IEE.svg~",
     "assets/symbols/TIM/EII.svg~",
