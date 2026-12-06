@@ -633,7 +633,7 @@ We fix the sociotype ILE as the reference element and identify it with the zero 
   <div class="spacer"><br><small></small></div>
 </div>
 
-<script src="/modelw.js" defer></script>
+<script src="Model-W/modelw.js" defer></script>
 
 ---
 
