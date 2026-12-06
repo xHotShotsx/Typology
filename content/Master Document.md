@@ -4065,7 +4065,7 @@ of 16 monadic (signed) elements, half of which occupy $F_{MG}$, depending on whe
 
 Like with $\mathbb{S}$, $H$ can be described by certain permutations such as $B = (1,2,3,4)(5,6,7,8)$ for order 4 relationships and $d = (1,6)(2,7)(3,8)(4,5)$ for order 2 relationships. From these generators, it follows directly that this permutation group is isomorphic to $\mathbb{Z}_{2} \times \mathbb{Z}_{4}$, that acts on 8 points, and hence Model G realises the transitive permutation group $8T_{2}$, when restricted to a single orbit.
 
-Since Model-G does not model all elements of the full socion for a type $t \in T$, the construction of Model G layouts for both process and result types, for which we'll denote $P$ and $R$, respectively, are needed to represent all information in the Socion. Thus, Model-G can be formally understood as $F_{MG} \times \{ P, R \}$ with $H$ acting on $F_{MG}$, the selector dichotomy (Process/Result) acting on $\{ P, R \}$ and no group action mixing the two.
+Since Model-G does not model all elements of the full Socion for a type $t \in T$, the construction of Model G layouts for both process and result types, for which we'll denote $P$ and $R$, respectively, are needed to represent all information in the Socion. Thus, Model-G can be formally understood as $F_{MG} \times \{ P, R \}$ with $H$ acting on $F_{MG}$, the selector dichotomy (Process/Result) acting on $\{ P, R \}$ and no group action mixing the two.
 
 #### Alternate Interpretations of Model A (Systems of Injections)
 
