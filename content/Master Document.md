@@ -865,7 +865,7 @@ _(Formative/Emergent)_
   <div class="spacer"><br><small></small></div>
 </div>
 
-<script src="/modelw.js" defer></script>
+<script src="Model-W/modelw.js" defer></script>
 
 ---
 
