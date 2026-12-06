@@ -11,12 +11,14 @@
             "id": "3034c5e1cf375992",
             "type": "leaf",
             "state": {
-              "type": "openapi-view",
+              "type": "markdown",
               "state": {
-                "file": "package.json"
+                "file": "Retard.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "circle-dot",
-              "title": "OpenAPI View: package.json"
+              "icon": "lucide-file",
+              "title": "Retard"
             }
           }
         ]
@@ -226,8 +228,9 @@
   },
   "active": "3034c5e1cf375992",
   "lastOpenFiles": [
-    "package-lock.json",
     "package.json",
+    "Retard.md",
+    "package-lock.json",
     "Pasted image 20260303231426.png",
     "Vault.md",
     "quartz.layout.ts",
@@ -241,7 +244,6 @@
     "assets/symbols/TIM/ESI.svg~",
     "assets/symbols/TIM/SEE.svg~",
     "assets/symbols/TIM/ILI.svg~",
-    "assets/symbols/TIM/LIE.svg~",
     "assets/symbols/TIM/SLI.svg",
     "assets/symbols/TIM/SLE.svg",
     "assets/symbols/TIM/SEI.svg",
@@ -270,7 +272,6 @@
     "content/Intertype Relations/A Representation-Theoretic Framework for Intertype Relations in Socionics.md",
     "content/Intertype Relations/Applying Churiumov's Algebra to the Tencer-Minaev Space.md",
     "content/Models/Model-W/Model-W.md",
-    "content/Models/Model-W/Function Dichotomies (Model-W).md",
-    "content/Models/Model-W/Model-W Tencer-Minaev Key.md"
+    "content/Models/Model-W/Function Dichotomies (Model-W).md"
   ]
 }
