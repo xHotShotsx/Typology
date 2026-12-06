@@ -6,7 +6,7 @@ The transitive permutation group $8T_{9}$ is the 9th transitive subgroup of the 
 
 In Model A, we have a set $F_{MA}$ of 8 functions (labelled points) and a set 
 
-$$I = \{ \mathrm{Ne}, \mathrm{Si}, \mathrm{Fe}, \mathrm{Ti}, \mathrm{Se}, \mathrm{Ni}, \mathrm{Te}, \mathrm{Fi} \}, \{ ![[Ni.svg]] \}$$
+$$I = \{ \mathrm{Ne}, \mathrm{Si}, \mathrm{Fe}, \mathrm{Ti}, \mathrm{Se}, \mathrm{Ni}, \mathrm{Te}, \mathrm{Fi} \}$$
 
 of 8 information metabolism elements (IMEs) occupying $F_{MA}$. The group which comprises the classical intertype relations $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$ acts on functions transitively by permuting them in specific ways depending on the action applied (i.e. the relationship that acts on Model A by permuting its set of functions). For instance, the kindred relationship $k \in \mathbb{S}$ exchanges functions 2 and 4, but also functions 6 and 8. Therefore, we can denote this as $(2,4)(6,8)$. An order 4 relationship like the supervisee $s \in \mathbb{S}$ shifts functions 1-4 as well as functions 5-8, cyclically, which can be expressed as $(1,2,3,4)(5,6,7,8)$. 
 
@@ -28,7 +28,7 @@ of 16 monadic (signed) elements, half of which occupy $F_{MG}$, depending on whe
 
 Like with $\mathbb{S}$, $H$ can be described by certain permutations such as $B = (1,2,3,4)(5,6,7,8)$ for order 4 relationships and $d = (1,6)(2,7)(3,8)(4,5)$ for order 2 relationships. From these generators, it follows directly that this permutation group is isomorphic to $\mathbb{Z}_{2} \times \mathbb{Z}_{4}$, that acts on 8 points, and hence Model G realises the transitive permutation group $8T_{2}$, when restricted to a single orbit.
 
-Since Model-G does not model all elements of the full socion for a type $t \in T$, the construction of Model G layouts for both process and result types, for which we'll denote $P$ and $R$, respectively, are needed to represent all information in the Socion. Thus, Model-G can be formally understood as $F_{MG} \times \{ P, R \}$ with $H$ acting on $F_{MG}$, the selector dichotomy (Process/Result) acting on $\{ P, R \}$ and no group action mixing the two.
+Since Model-G does not model all elements of the full Socion for a type $t \in T$, the construction of Model G layouts for both process and result types, for which we'll denote $P$ and $R$, respectively, are needed to represent all information in the Socion. Thus, Model-G can be formally understood as $F_{MG} \times \{ P, R \}$ with $H$ acting on $F_{MG}$, the selector dichotomy (Process/Result) acting on $\{ P, R \}$ and no group action mixing the two.
 
 # Alternate Interpretations of Model A (Systems of Injections)
 
