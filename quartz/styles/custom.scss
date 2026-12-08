@@ -356,24 +356,23 @@ table.tetra th, table.tetra td {
 
 table th:has(> .cell-alpha),
 td:has(> .cell-alpha) {
-    background-color: #1c1c84 !important;
+    background-color: var(--cell-alpha) !important;
 }
 
 table th:has(> .cell-beta),
 td:has(> .cell-beta) {
-    background-color: #780606
- !important;
+    background-color: var(--cell-beta) !important;
 }
 
 
 table th:has(> .cell-gamma),
 td:has(> .cell-gamma) {
-    background-color: orangered !important;
+    background-color: var(--cell-gamma) !important;
 }
 
 table th:has(> .cell-delta),
 td:has(> .cell-delta) {
-    background-color: #2E6F40 !important;
+    background-color: var(--cell-delta) !important;
 }
 
 .callout {

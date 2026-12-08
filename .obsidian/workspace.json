@@ -228,6 +228,8 @@
   },
   "active": "3034c5e1cf375992",
   "lastOpenFiles": [
+    "quartz/styles/custom.scss~",
+    "quartz/styles/4913",
     "content/Models/Models-A-G/Injections - Function Dichotomies to TIM Tetrachotomies.md",
     "content/Models/Models-A-G/A Potential Third Dimensionality Metric for Model-A.md",
     "content/Partition Spaces/Hexadecachotomies/Table of Proposed TIM Symbols.md",
@@ -257,7 +259,6 @@
     "assets/symbols/TIM/SLI.svg~",
     "assets/symbols/TIM/ESI.svg~",
     "assets/symbols/TIM/SEE.svg~",
-    "assets/symbols/TIM/ILI.svg~",
     "assets/symbols/TIM/SLI.svg",
     "assets/symbols/TIM/SLE.svg",
     "assets/symbols/TIM/SEI.svg",
@@ -272,7 +273,6 @@
     "content/Partition Spaces/Dichotomies/TIM Dichotomy Index.md",
     "content/Partition Spaces/Dichotomies/Tencer-Minaev/Dichotomy Table (Tencer-Minaev).md",
     "content/Models/Model-W/Dichotomy Classifications (Modern Tencer-Minaev).md",
-    "content/Intertype Relations/A Representation-Theoretic Framework for Intertype Relations in Socionics.md",
-    "content/Intertype Relations/Applying Churiumov's Algebra to the Tencer-Minaev Space.md"
+    "content/Intertype Relations/A Representation-Theoretic Framework for Intertype Relations in Socionics.md"
   ]
 }
