@@ -1,4 +1,4 @@
-# Model A/U1
+# Model A[U1]
 
 |                   TIM                   |                        Base                        |                      Creative                      |                        Role                        |                     Vulnerable                     |                     Suggestive                     |                     Mobilising                     |                      Ignoring                      |                   Demonstrative                    |
 | :-------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: |
@@ -20,7 +20,7 @@
 | <span class="cell-delta">**SLI**</span> | <span class="cell-delta">**Si<sup>+</sup>**</span> |      <span class="cell-delta">**Te<sup>-</sup>**</span>       | <span class="cell-delta">**Ni<sup>+</sup>**</span> |      <span class="cell-delta">**Fe<sup>-</sup>**</span>       |      <span class="cell-delta">**Ne<sup>-</sup>**</span>       | <span class="cell-delta">**Fi<sup>+</sup>**</span> |      <span class="cell-delta">**Se<sup>-</sup>**</span>       | <span class="cell-delta">**Ti<sup>+</sup>**</span> |
 
 
-# Model A/U2
+# Model A[U2]
 
 |                   TIM                   |                        Base                        |                      Creative                      |                        Role                        |                     Vulnerable                     |                     Suggestive                     |                     Mobilising                     |                      Ignoring                      |                   Demonstrative                    |
 | :-------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: |
@@ -42,7 +42,7 @@
 | <span class="cell-delta">**SLI**</span> | <span class="cell-delta">**Si<sup>+</sup>**</span> |      <span class="cell-delta">**Te<sup>-</sup>**</span>       | <span class="cell-delta">**Ni<sup>+</sup>**</span> |      <span class="cell-delta">**Fe<sup>-</sup>**</span>       | <span class="cell-delta">**Ne<sup>+</sup>**</span> |      <span class="cell-delta">**Fi<sup>-</sup>**</span>       | <span class="cell-delta">**Se<sup>+</sup>**</span> |      <span class="cell-delta">**Ti<sup>-</sup>**</span>       |
 
 
-# Model A/U3
+# Model A[U3]
 
 |                   TIM                   |                  Base                   |                Creative                 |                  Role                   |               Vulnerable                |               Suggestive                |               Mobilising                |                Observing                |              Demonstrative              |
 | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: |
@@ -64,7 +64,7 @@
 | <span class="cell-delta">**SLI**</span> | <span class="cell-delta">**Si<sup>+</sup>**</span> | <span class="cell-delta">**Te<sup>+</sup>**</span> | <span class="cell-delta">**Ni<sup>+</sup>**</span> | <span class="cell-delta">**Fe<sup>+</sup>**</span> | <span class="cell-delta">**Ne<sup>-</sup>**</span> | <span class="cell-delta">**Fi<sup>-</sup>**</span> | <span class="cell-delta">**Se<sup>-</sup>**</span> | <span class="cell-delta">**Ti<sup>-</sup>**</span> |
 
 
-# Model A/U4
+# Model A[U4]
 
 |                   TIM                   |                  Base                   |                Creative                 |                  Role                   |               Vulnerable                |               Suggestive                |               Mobilising                |                Ignoring                 |              Demonstrative              |
 | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: |
