@@ -23345,7 +23345,7 @@ $a \mapsto (0, 0, 1, 1)$
 |  0010  | EII  |   Supervisor   |  Positivist  |
 |  0001  | SEI  |      Dual      |   Questim    |
 |  0000  | SLE  |  Look-a-like   | 2nd-External |
-z
+
 
 #### ITR by Trait Matrix
 
