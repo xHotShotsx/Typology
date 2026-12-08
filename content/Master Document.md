@@ -81,7 +81,7 @@ _All notes concatenated and hyperlinked. Exceptions include any external books o
         - [Untitled](#partition-spaces-dichotomies-xnor-unique-reports-untitled)
   - _Hexadecachotomies_
       - [Table of Monadic Elements](#partition-spaces-hexadecachotomies-table-of-monadic-elements)
-      - [Table of Proposed TIM Symbols]()](#partition-spaces-hexadecachotomies-table-of-proposed-tim-symbols)
+      - [Table of Proposed TIM Symbols](#partition-spaces-hexadecachotomies-table-of-proposed-tim-symbols)
   - _Octachotomies / Reinin_
         - [Octachotomy Table (Reinin)](#partition-spaces-octachotomies-reinin-octachotomy-table-reinin)
   - _Octachotomies / Tencer-Minaev_
