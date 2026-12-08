@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "08cfbbbcb664b54d",
+        "id": "5313afaaadb4e097",
         "type": "tabs",
         "children": [
           {
-            "id": "3034c5e1cf375992",
+            "id": "7b58d44ecb2b2e3b",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "content/Models/Classification of Models.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Classification of Models"
+              "title": "New tab"
             }
           }
         ]
@@ -226,11 +222,11 @@
       "enhanced-pdf-export:Export active Markdown to PDF": false
     }
   },
-  "active": "3034c5e1cf375992",
+  "active": "ad6a934cf9b557e4",
   "lastOpenFiles": [
+    "content/Models/Classification of Models.md",
     "content/Master Document.md",
     "().md",
-    "content/Models/Classification of Models.md",
     "content/Partition Spaces/Hexadecachotomies/Table of Proposed TIM Symbols.md",
     "quartz/styles/custom.scss~",
     "content/Partition Spaces/Hexadecachotomies/Table of Monadic Elements.md",
