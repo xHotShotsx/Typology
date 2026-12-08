@@ -156,7 +156,7 @@ _All notes concatenated and hyperlinked. Exceptions include any external books o
 - [[16-Component Model of the TIM and the Socion
 - https://socionbyexample.blogspot.com/2022/09/blocks-are-subcategories-of-quadras.html
 - https://socionbyexample.blogspot.com/2022/09/blocks-are-subcategories-of-quadras.html
-- https://www.socionics.or.jp/en/function/
+- https://www.socionics.or.jp/en/blocks/
 
 
 ---
