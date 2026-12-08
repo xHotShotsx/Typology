@@ -113,10 +113,10 @@ _All notes concatenated and hyperlinked. Exceptions include any external books o
 | :----: | :---------------------: | :--------------------------------------------------------------------: | :----------: | :--------------------: | :--------------------------------------------------------------------: | :----------: | :--------------------------: |
 | **1**  | **Model A (Canonical)** |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             | $\checkmark$ |        $8T_{9}$        |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             |   $\times$   |         $\{ e, k \}$         |
 | **2**  | **Model V (Canonical)** |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             | $\checkmark$ |        $8T_{9}$        |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             |   $\times$   |         $\{ e, m \}$         |
-| **3**  |     **Model A/U1**      |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             |   $\times$   |        **N/A**         |        $\text{Democratic/Aristocratic} \cong \mathbb{Z}_{2}^3$         |   $\times$   |           **N/A**            |
-| **4**  |     **Model A/U2**      |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             |   $\times$   |        **N/A**         |                 $\text{Questim/Declatim} \cong D_{4}$                  |   $\times$   |           **N/A**            |
-| **5**  |     **Model A/U3**      |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             |   $\times$   |        **N/A**         |   $\text{Process/Result} \cong \mathbb{Z}_{2} \times \mathbb{Z}_{4}$   |   $\times$   |           **N/A**            |
-| **6**  |     **Model A/U4**      |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             |   $\times$   |        **N/A**         |               $\text{Positivist/Negativist} \cong D_{4}$               |   $\times$   |           **N/A**            |
+| **3**  |     **Model A[U1]**      |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             |   $\times$   |        **N/A**         |        $\text{Democratic/Aristocratic} \cong \mathbb{Z}_{2}^3$         |   $\times$   |           **N/A**            |
+| **4**  |     **Model A[U2]**      |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             |   $\times$   |        **N/A**         |                 $\text{Questim/Declatim} \cong D_{4}$                  |   $\times$   |           **N/A**            |
+| **5**  |     **Model A[U3]**      |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             |   $\times$   |        **N/A**         |   $\text{Process/Result} \cong \mathbb{Z}_{2} \times \mathbb{Z}_{4}$   |   $\times$   |           **N/A**            |
+| **6**  |     **Model A[U4]**      |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             |   $\times$   |        **N/A**         |               $\text{Positivist/Negativist} \cong D_{4}$               |   $\times$   |           **N/A**            |
 | **7**  |       **Model G**       |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             |   $\times$   |        **N/A**         |   $\text{Process/Result} \cong \mathbb{Z}_{2} \times \mathbb{Z}_{4}$   |   $\times$   |           **N/A**            |
 | **8**  |     **Model V/C1**      |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             |   $\times$   |        **N/A**         |          $\text{Irrational/Rational} \cong \mathbb{Z}_{2}^3$           |   $\times$   |           **N/A**            |
 | **9**  |     **Model V/C2**      |             $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$             |   $\times$   |        **N/A**         |              $\text{Extroverted/Introverted} \cong D_{4}$              |   $\times$   |           **N/A**            |
@@ -3550,7 +3550,7 @@ This post regarding energetic dimensionality is tentative, so take it with a gra
 	- Function Tetrachotomy $\longrightarrow$  TIM Octachotomy
 	- Function Octachotomy $\longrightarrow$  TIM Hexadecachotomy 
 
-##### Model A/U1
+##### Model A[U1]
 
 |   Function Dichotomy   |      TIM Tetrachotomy Construction       |     TIM Tetrachotomy      |
 | :--------------------: | :--------------------------------------: | :-----------------------: |
@@ -3564,7 +3564,7 @@ This post regarding energetic dimensionality is tentative, so take it with a gra
 | Evaluatory/Situational | $G_{1} \cap R_{4} \cap I_{4} \cap U_{1}$ |     Occupation Groups     |
 
 
-##### Model A/U3
+##### Model A[U3]
 ###### Reinin
 ###### For Irrational Types
 
@@ -3919,7 +3919,7 @@ This post regarding energetic dimensionality is tentative, so take it with a gra
 
 ### Injections - Model A and Model G Charge Systems
 
-#### Model A/U1
+#### Model A[U1]
 
 |                   TIM                   |                        Base                        |                      Creative                      |                        Role                        |                     Vulnerable                     |                     Suggestive                     |                     Mobilising                     |                      Ignoring                      |                   Demonstrative                    |
 | :-------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: |
@@ -3941,7 +3941,7 @@ This post regarding energetic dimensionality is tentative, so take it with a gra
 | <span class="cell-delta">**SLI**</span> | <span class="cell-delta">**Si<sup>+</sup>**</span> |      <span class="cell-delta">**Te<sup>-</sup>**</span>       | <span class="cell-delta">**Ni<sup>+</sup>**</span> |      <span class="cell-delta">**Fe<sup>-</sup>**</span>       |      <span class="cell-delta">**Ne<sup>-</sup>**</span>       | <span class="cell-delta">**Fi<sup>+</sup>**</span> |      <span class="cell-delta">**Se<sup>-</sup>**</span>       | <span class="cell-delta">**Ti<sup>+</sup>**</span> |
 
 
-#### Model A/U2
+#### Model A[U2]
 
 |                   TIM                   |                        Base                        |                      Creative                      |                        Role                        |                     Vulnerable                     |                     Suggestive                     |                     Mobilising                     |                      Ignoring                      |                   Demonstrative                    |
 | :-------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: | :------------------------------------------------: |
@@ -3963,7 +3963,7 @@ This post regarding energetic dimensionality is tentative, so take it with a gra
 | <span class="cell-delta">**SLI**</span> | <span class="cell-delta">**Si<sup>+</sup>**</span> |      <span class="cell-delta">**Te<sup>-</sup>**</span>       | <span class="cell-delta">**Ni<sup>+</sup>**</span> |      <span class="cell-delta">**Fe<sup>-</sup>**</span>       | <span class="cell-delta">**Ne<sup>+</sup>**</span> |      <span class="cell-delta">**Fi<sup>-</sup>**</span>       | <span class="cell-delta">**Se<sup>+</sup>**</span> |      <span class="cell-delta">**Ti<sup>-</sup>**</span>       |
 
 
-#### Model A/U3
+#### Model A[U3]
 
 |                   TIM                   |                  Base                   |                Creative                 |                  Role                   |               Vulnerable                |               Suggestive                |               Mobilising                |                Observing                |              Demonstrative              |
 | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: |
@@ -3985,7 +3985,7 @@ This post regarding energetic dimensionality is tentative, so take it with a gra
 | <span class="cell-delta">**SLI**</span> | <span class="cell-delta">**Si<sup>+</sup>**</span> | <span class="cell-delta">**Te<sup>+</sup>**</span> | <span class="cell-delta">**Ni<sup>+</sup>**</span> | <span class="cell-delta">**Fe<sup>+</sup>**</span> | <span class="cell-delta">**Ne<sup>-</sup>**</span> | <span class="cell-delta">**Fi<sup>-</sup>**</span> | <span class="cell-delta">**Se<sup>-</sup>**</span> | <span class="cell-delta">**Ti<sup>-</sup>**</span> |
 
 
-#### Model A/U4
+#### Model A[U4]
 
 |                   TIM                   |                  Base                   |                Creative                 |                  Role                   |               Vulnerable                |               Suggestive                |               Mobilising                |                Ignoring                 |              Demonstrative              |
 | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: | :-------------------------------------: |
