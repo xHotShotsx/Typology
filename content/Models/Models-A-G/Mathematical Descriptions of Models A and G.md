@@ -34,6 +34,8 @@ $$u \cdot (f,X) = (u \cdot f, X), \quad u \in U, X \in \{ P, R \}$$
 
 This has two orbits, $F_\text{{MG}} \times {P}$ and $F_{\text{MG}} \times R$. The selector dichotomy (Process/Result) chooses the sheet, and no element of $U$ moves between sheets.
 
+Therefore, the acting group of Model G is the index-2 subgrop $U \leq \mathbb{S}$
+
 ## Injection Models of Model A
 
 The set $I$ is sometimes replaced by the set $\mathcal{E}$, and the acting group is then no longer $S$ but an index-2 subgroup $U$. The same structure follows:
