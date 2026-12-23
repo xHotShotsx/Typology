@@ -48,12 +48,12 @@ Index-2 subgroups not associated with converse dichotomies (these are the *vecto
 
 ## Classification Proposal of the 'V-Models'
 
-$\text{V}[\mathbb{S}]$: Model defined by the full transitive $D_{4} \times \mathbb{Z}_{2}$ action on the set of 8 functions. Baseline Model V with the Mirror Elements (MEs).    
-$\text{V}[\mathbb{S}/C_{1}]$: Model that is theoretical. Irrational/Rational $\cong \mathbb{Z}_{2}^3$ serves as the basis here, which has a transitive action on the set of 8 functions.    
-$\text{V}[\mathbb{S}/C_{2}]$: Theoretical model. The basis is Extroverted/Introverted $\cong D_{4}$ which acts transitively on the set of 8 functions.  
-$\text{V}[\mathbb{S}/C_{3}]$: Model deployed by the School of Classical Socionics (SCS) and School of Humanitarian Socionics (SHS) for Model G. The basis is Process/Result $\cong \mathbb{Z}_{2} \times \mathbb{Z}_{4}$ which acts transitively on the set of 8 functions.  
-$\text{V}[\mathbb{S}/C_{4}]$: Model that is theoretical. Positivist/Negativist $\cong D_{4}$ is the basis here, which acts transitively on the set of 8 functions.  
-
+|       Model       |   Dichotomy preserved   |                 $U_i$                  |                           Use                           |
+| :---------------: | :---------------------: | :------------------------------------: | :-----------------------------------------------------: |
+| $\text{V}[C_{1}]$ | Democratic/Aristocratic |            $\mathbb{Z}_2^3$            |                       Theoretical                       |
+| $\text{V}[C_{2}]$ |    Questim/Declatim     |                $D_{4}$                 |                           SSS                           |
+| $\text{V}[C_{3}]$ |     Process/Result      | $\mathbb{Z}_{2} \times \mathbb{Z}_{4}$ | SCS; School of Humanitarian Socionics (SHS) for Model G |
+| $\text{V}[C_{4}]$ |  Positivist/Negativist  |                                        |                       Theoretical                       |
 # Further Reading / References
 
 - [[Dichotomy Table (Semidual Mirage HEF)]]
