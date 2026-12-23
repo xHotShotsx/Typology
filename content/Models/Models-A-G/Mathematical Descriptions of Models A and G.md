@@ -40,8 +40,10 @@ This has two orbits, $F_\text{{MG}} \times \{P\}$ and $F_\text{{MG}} \times \{R\
 
 ## Injection Models of Model A
 
-The set $I$ is sometimes substituted for the set $\mathcal{E}$, and consequently the acting group on Model A is no longer $\mathbb{S}$, but an index-2 subgroup of it. For example, in the School of Classical Socionics (SCS), the set of functions is acted on by $H \cong \mathbb{Z}_{2} \times \mathbb{Z}_{4}$ (Process/Result), so in this sense Models A and G are isomorphic (both $8T_{2}$ groups). However, in the School of System Socionics (SSS), the set of functions is acted on by the Questim/Declatim subgroup, which is isomorphic to $D_4$ (the dihedral group of order 8). In this sense, Model A can be can be decomposed into the two orbits of $\mathbb{S}$, one of which can be described as the transitive permutation group $8T_{4}$, which is a subgroup of $S_8$ and is isomorphic to $D_4$.
+The set $I$ is sometimes replaced by the set $E$, and the acting group is then no longer $S$ but an index-2 subgroup $U$. The same structure follows:
 
+- **One sheet:** $U$ acts regularly on the 8 functions.
+- **The **
 **Note:** Since the 16 elements in these models have the same incidence structure as the 16 types, the two can be identified: one could equally say that the leading function of an ILE is occupied not by Ne⁺, but by ILE.
 
 ## What counts as an acceptable system of injections?
