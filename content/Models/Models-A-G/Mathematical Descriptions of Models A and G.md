@@ -44,6 +44,7 @@ This has two orbits, $F_\text{{MG}} \times \{P\}$ and $F_\text{{MG}} \times \{R\
 
 The set $I$ is sometimes substituted for the set $\mathcal{E}$, and consequently the acting group on Model A is no longer $\mathbb{S}$, but an index-2 subgroup of it. For example, in the School of Classical Socionics (SCS), the set of functions is acted on by $H \cong \mathbb{Z}_{2} \times \mathbb{Z}_{4}$ (Process/Result), so in this sense Models A and G are isomorphic (both $8T_{2}$ groups). However, in the School of System Socionics (SSS), the set of functions is acted on by the Questim/Declatim subgroup, which is isomorphic to $D_4$ (the dihedral group of order 8). In this sense, Model A can be can be decomposed into the two orbits of $\mathbb{S}$, one of which can be described as the transitive permutation group $8T_{4}$, which is a subgroup of $S_8$ and is isomorphic to $D_4$.
 
+**Note:** 
 **Technical note:** Systems of injections (charge models with only 8 functions) are best viewed as **orbit models**. Any compatible index-2 subgroup $H$ acts transitively on a single orbit of size 8 (hence an $8T_{k}$ label applies). The full charge construction $F \times \{ A,B \}$ is an intransitive $H$-set with two orbits; it is not itself an $nT_{k}$ object unless extended by a sheet-swapping element, yielding a transitive $16T_{\mathscr{l}}$ action.
 
 ## What counts as an acceptable system of injections?
