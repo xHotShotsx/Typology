@@ -61,7 +61,9 @@ The other index-2 subgroups of $\mathbb{S}$ belong to the *general* dichotomies 
 
 # Classification Proposal of the 'A-Models'
 
-Model $\text{A}[\mathbb{S}]$ is the baseline model 
+Model $\text{A}[\mathbb{S}]$ is the baseline model A: $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$ acting transitively on the 8 functions, with the IMEs.
+
+Each $\text{A}[U]$
 
 # Function Dichotomies
 ## Classical
