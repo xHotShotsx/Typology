@@ -66,10 +66,12 @@ Model $\text{A}[\mathbb{S}]$ is the baseline model A: $\mathbb{S} \cong D_{4} \t
 Each $\text{A}[U_{i}]$ below has two orbits. The action on each sheet is regular.
 
 
-| Model |     |     |     |
-| ----- | --- | --- | --- |
-|       |     |     |     |
-|       |     |     |     |
+|       Model       |   Dichotomy preserved   | $U_i$ | Use |
+| :---------------: | :---------------------: | :---: | :-: |
+| $\text{A}[U_{1}]$ | Democratic/Aristocratic |       |     |
+|                   |                         |       |     |
+|                   |                         |       |     |
+|                   |                         |       |     |
 
 
 # Function Dichotomies
