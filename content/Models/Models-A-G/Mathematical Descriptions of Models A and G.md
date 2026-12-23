@@ -66,12 +66,12 @@ Model $\text{A}[\mathbb{S}]$ is the baseline model A: $\mathbb{S} \cong D_{4} \t
 Each $\text{A}[U_{i}]$ below has two orbits. The action on each sheet is regular.
 
 
-|       Model       |   Dichotomy preserved   |      $U_i$       |                           Use                           |
-| :---------------: | :---------------------: | :--------------: | :-----------------------------------------------------: |
-| $\text{A}[U_{1}]$ | Democratic/Aristocratic | $\mathbb{Z}_2^3$ |                       Theoretical                       |
-|                   |                         |     $D_{4}$      |                           SSS                           |
-|                   |                         |     $\mathb$     | SCS; School of Humanitarian Socionics (SHS) for Model G |
-|                   |                         |                  |                       Theoretical                       |
+|       Model       |   Dichotomy preserved   |                 $U_i$                  |                           Use                           |
+| :---------------: | :---------------------: | :------------------------------------: | :-----------------------------------------------------: |
+| $\text{A}[U_{1}]$ | Democratic/Aristocratic |            $\mathbb{Z}_2^3$            |                       Theoretical                       |
+|    $\text{A}$     |    Questim/Declatim     |                $D_{4}$                 |                           SSS                           |
+|                   |     Process/Result      | $\mathbb{Z}_{2} \times \mathbb{Z}_{4}$ | SCS; School of Humanitarian Socionics (SHS) for Model G |
+|                   |  Positivist/Negativist  |                                        |                       Theoretical                       |
 
 
 # Function Dichotomies
