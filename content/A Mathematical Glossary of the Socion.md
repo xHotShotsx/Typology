@@ -102,6 +102,7 @@ Each Model $\text{A}[U_{i}]$ below has two orbits. The action on each sheet is r
 | $\text{A}[U_{2}]$ |    Questim/Declatim     |                $D_{4}$                 |                           SSS                           |
 | $\text{A}[U_{3}]$ |     Process/Result      | $\mathbb{Z}_{2} \times \mathbb{Z}_{4}$ | SCS; School of Humanitarian Socionics (SHS) for Model G |
 | $\text{A}[U_{4}]$ |  Positivist/Negativist  |                                        |                       Theoretical                       |
+
 # V-Models
 
 Model $\text{V}[\mathbb{S}]$ is the baseline Model V: $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$ acting transitively on the 8 functions, with the information blocks.
