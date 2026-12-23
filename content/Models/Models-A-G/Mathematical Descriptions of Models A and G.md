@@ -28,17 +28,17 @@ of 16 signed elements, or 'charges', half of which occupy $F_\text{{MG}}$, depen
 
 The acting group is the index-2 subgroup $U \leq \mathbb{S}$ that preserves Process/Result, with $U \cong \mathbb{Z}_2 \times \mathbb{Z}_4$. It can be described by permutations such as $B=(1,2,3,4)(5,6,7,8)$ for an order-4 relation and $d = (1,6)(2,7)(3,8)(4,5)$ for an order 2 relation.
 
-On $F_\text{{MG}}$ alone this action is transitive. Model G as a whole is not. It needs oth the Process and the Result layouts to represent the Socion, so its underlying set is $F_\text{{MG}} \times \{P,R\}$, with
+On $F_\text{{MG}}$ alone this action is transitive. Model G as a whole is not. It needs both the Process and the Result layouts to represent the Socion, so its underlying set is $F_\text{{MG}} \times \{P,R\}$, with
 
 $$u \cdot (f,X) = (u \cdot f, X), \quad u \in U, X \in \{ P, R \}$$
 
-This has two orbits, $F_\text{{MG}} \times {P}$ amd $F_{\text{MG}} \times R$. The selector dichotomy (Process/Result) chooses the sheet, and no element of $U$ moves between sheets.
+This has two orbits, $F_\text{{MG}} \times {P}$ and $F_{\text{MG}} \times R$. The selector dichotomy (Process/Result) chooses the sheet, and no element of $U$ moves between sheets.
 
 The set of functions is acted on by the index-2 subgroup of $\mathbb{S}$ that describes Process/Result, for which we'll denote $H$, and is isomorphic to $\mathbb{Z}_{2} \times \mathbb{Z}_{4}$. $H$ acts on functions in specific ways depending on the action applied, for a particular type $t \in T$.
 
-On $F_
+This has two orbits, $F_\text{{MG}} \times \{P\}$ and $F_{MG} \times \{R\}$. The selector (Process/Result) chooses the sheet, and no element of $U$ moves between sheets.
 
-## Alternate Interpretations of Model A (Systems of Injections)
+## Injection Models of Model A
 
 The set $I$ is sometimes substituted for the set $\mathcal{E}$, and consequently the acting group on Model A is no longer $\mathbb{S}$, but an index-2 subgroup of it. For example, in the School of Classical Socionics (SCS), the set of functions is acted on by $H \cong \mathbb{Z}_{2} \times \mathbb{Z}_{4}$ (Process/Result), so in this sense Models A and G are isomorphic (both $8T_{2}$ groups). However, in the School of System Socionics (SSS), the set of functions is acted on by the Questim/Declatim subgroup, which is isomorphic to $D_4$ (the dihedral group of order 8). In this sense, Model A can be can be decomposed into the two orbits of $\mathbb{S}$, one of which can be described as the transitive permutation group $8T_{4}$, which is a subgroup of $S_8$ and is isomorphic to $D_4$.
 
