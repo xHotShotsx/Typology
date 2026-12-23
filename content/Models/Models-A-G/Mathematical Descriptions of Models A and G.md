@@ -36,7 +36,9 @@ This has two orbits, $F_\text{{MG}} \times {P}$ and $F_{\text{MG}} \times R$. Th
 
 The set of functions is acted on by the index-2 subgroup of $\mathbb{S}$ that describes Process/Result, for which we'll denote $H$, and is isomorphic to $\mathbb{Z}_{2} \times \mathbb{Z}_{4}$. $H$ acts on functions in specific ways depending on the action applied, for a particular type $t \in T$.
 
-This has two orbits, $F_\text{{MG}} \times \{P\}$ and $F_{MG} \times \{R\}$. The selector (Process/Result) chooses the sheet, and no element of $U$ moves between sheets.
+This has two orbits, $F_\text{{MG}} \times \{P\}$ and $F_\text{{MG}} \times \{R\}$. The selector (Process/Result) chooses the sheet, and no element of $U$ moves between sheets.
+
+**Note:** 
 
 ## Injection Models of Model A
 
