@@ -46,11 +46,11 @@ The reason for this restriction is structural. Each mirror element $m \in M$ adm
 
 Index-2 subgroups not associated with converse dichotomies (these are the *vector* dichotomies, which when intersected define the 'Challenge Response' tetrachotomy) fail to satisfy this condition, as they induce splittings that cannot be reconciled with the monadic decomposition of elements in $M$. Consequently, no other index-2 subgroup of $\mathbb{S}$ satisfies the uniform monadic-refinement constraint above.
 
-## Classification Proposal of the 'V-Models'
+## Classification Proposal of the V-Models
 
-Model $\text{A}[\mathbb{S}]$ is the baseline model A: $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$ acting transitively on the 8 functions, with the IMEs.
+Model $\text{V}[\mathbb{S}]$ is the baseline Model V: $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$ acting transitively on the 8 functions, with the information blocks.
 
-Each Model $\text{A}[U_{i}]$ below has two orbits. The action on each sheet is regular.
+Each Model $\text{V}[C_{i}]$ below has two orbits. The action on each sheet is regular.
 
 |       Model       |   Dichotomy preserved   |                 $C_i$                  |                                 Use                                 |
 | :---------------: | :---------------------: | :------------------------------------: | :-----------------------------------------------------------------: |
