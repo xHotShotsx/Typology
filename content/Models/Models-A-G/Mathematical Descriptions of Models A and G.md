@@ -26,7 +26,7 @@ $$\mathcal{E} = \{ \mathrm{Ne^+}, \mathrm{Si^-},  \mathrm{Fe^+}, \mathrm{Ti^-}, 
 
 of 16 signed elements, or 'charges', half of which occupy $F_{MG}$, depending on whether a type is Process or Result.
 
-The acting group is the index-2 subgroup $U \mathbb{S}
+The acting group is the index-2 subgroup $U \leq \mathbb{S}$ that preserves Process/Result, with $U  
 
 The set of functions is acted on by the index-2 subgroup of $\mathbb{S}$ that describes Process/Result, for which we'll denote $H$, and is isomorphic to $\mathbb{Z}_{2} \times \mathbb{Z}_{4}$. $H$ acts on functions in specific ways depending on the action applied, for a particular type $t \in T$.
 
