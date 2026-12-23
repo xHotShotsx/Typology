@@ -48,6 +48,10 @@ Index-2 subgroups not associated with converse dichotomies (these are the *vecto
 
 ## Classification Proposal of the 'V-Models'
 
+Model $\text{A}[\mathbb{S}]$ is the baseline model A: $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$ acting transitively on the 8 functions, with the IMEs.
+
+Each Model $\text{A}[U_{i}]$ below has two orbits. The action on each sheet is regular.
+
 |       Model       |   Dichotomy preserved   |                 $C_i$                  |                                 Use                                 |
 | :---------------: | :---------------------: | :------------------------------------: | :-----------------------------------------------------------------: |
 | $\text{V}[C_{1}]$ |   Irrational/Rational   |            $\mathbb{Z}_2^3$            |                             Theoretical                             |

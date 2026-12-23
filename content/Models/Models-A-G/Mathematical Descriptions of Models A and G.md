@@ -59,7 +59,7 @@ The reason for this restriction is structural. Each information element $i \in I
 
 The other index-2 subgroups of $\mathbb{S}$ belong to the *general* dichotomies (which when intersected define the 'Temperament' tetrachotomy). They induce splittings hat cannot be reconciled with the monadic decomposition of the elements in $I$, so none of them satisfy this constraint.
 
-# Classification Proposal of the 'A-Models'
+# Classification Proposal of the A-Models
 
 Model $\text{A}[\mathbb{S}]$ is the baseline model A: $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$ acting transitively on the 8 functions, with the IMEs.
 
