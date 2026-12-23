@@ -44,6 +44,9 @@ The set $I$ is sometimes replaced by the set $E$, and the acting group is then n
 
 - **One sheet:** $U$ acts regularly on the 8 functions.
 - **The full model:** $F \times \{X, Y\}$ is an intransitive $U$-set with two orbits.
+
+For example, the School of Classical Socionics (SCS) uses the Process/Result subgroup, so $U \cong \mathbb{Z}_{2} \times {}$
+
 **Note:** Since the 16 elements in these models have the same incidence structure as the 16 types, the two can be identified: one could equally say that the leading function of an ILE is occupied not by Ne⁺, but by ILE.
 
 ## What counts as an acceptable system of injections?
