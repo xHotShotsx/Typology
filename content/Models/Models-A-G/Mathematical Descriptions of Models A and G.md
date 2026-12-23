@@ -43,7 +43,7 @@ This has two orbits, $F_\text{{MG}} \times \{P\}$ and $F_\text{{MG}} \times \{R\
 The set $I$ is sometimes replaced by the set $E$, and the acting group is then no longer $S$ but an index-2 subgroup $U$. The same structure follows:
 
 - **One sheet:** $U$ acts regularly on the 8 functions.
-- **The **
+- **The full model:** $F \times \{X, Y\}$ is an intransitive $U$-set with two orbits.
 **Note:** Since the 16 elements in these models have the same incidence structure as the 16 types, the two can be identified: one could equally say that the leading function of an ILE is occupied not by Ne⁺, but by ILE.
 
 ## What counts as an acceptable system of injections?
