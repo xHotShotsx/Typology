@@ -76,7 +76,7 @@ Model A is a surjective coset model: functions correspond to cosets of the 'kind
 # References / Further Reading
 
 - https://drive.google.com/file/d/1ISFXjLIVkWtsh6nj0hswnDy6V-q59MDF/view
-- [[Intertype Relations/A Representation-Theoretic Framework for Intertype Relations in Socionics|A Representation-Theoretic Framework for Intertype Relations in Socionics]]
+- [[Intertype Relations/A Representation-Theoretic Framework for Intertype Relations in Socionics]]
 - https://people.maths.bris.ac.uk/~matyd/GroupNames/T31.html
 - https://sedecology.blogspot.com/2020/07/the-presence-cube.html
 - https://varlawend.blogspot.com/2023/06/encyclopedia-of-model-g-and-model.html
