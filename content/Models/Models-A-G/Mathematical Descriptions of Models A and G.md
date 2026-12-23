@@ -71,7 +71,7 @@ Each Model $\text{A}[U_{i}]$ below has two orbits. The action on each sheet is r
 | $\text{A}[U_{1}]$ | Democratic/Aristocratic |            $\mathbb{Z}_2^3$            |                       Theoretical                       |
 | $\text{A}[U_{2}]$ |    Questim/Declatim     |                $D_{4}$                 |                           SSS                           |
 | $\text{A}[U_{3}]$ |     Process/Result      | $\mathbb{Z}_{2} \times \mathbb{Z}_{4}$ | SCS; School of Humanitarian Socionics (SHS) for Model G |
-| $\text{A}[U_{4}]$ |  Positivist/Negativist  |                                        |                       Theoretical                       |
+| $\text{A}[U_{4}]$ |  Positivist/Negativist  |                $D_{4}$                 |                       Theoretical                       |
 
 
 # Function Dichotomies
