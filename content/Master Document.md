@@ -2141,6 +2141,7 @@ Coordinate assignment:
   000 -> Ne
 
   001 -> Si
+  111 -> Suggestive
 
   010 -> Fe
 
