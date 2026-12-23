@@ -58,6 +58,7 @@ Each Model $\text{V}[C_{i}]$ below has two orbits. The action on each sheet is r
 | $\text{V}[C_{2}]$ | Extroverted/Introverted |                $D_{4}$                 |                             Theoretical                             |
 | $\text{V}[C_{3}]$ |     Process/Result      | $\mathbb{Z}_{2} \times \mathbb{Z}_{4}$ | SCS for Model A; School of Humanitarian Socionics (SHS) for Model G |
 | $\text{V}[C_{4}]$ |  Positivist/Negativist  |                $D_{4}$                 |                             Theoretical                             |
+
 # Further Reading / References
 
 - [[Dichotomy Table (Semidual Mirage HEF)]]
