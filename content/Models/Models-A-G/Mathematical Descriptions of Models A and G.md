@@ -38,7 +38,7 @@ The set of functions is acted on by the index-2 subgroup of $\mathbb{S}$ that de
 
 This has two orbits, $F_\text{{MG}} \times \{P\}$ and $F_\text{{MG}} \times \{R\}$. The selector (Process/Result) chooses the sheet, and no element of $U$ moves between sheets.
 
-**Note:** 
+**Note:** Since the 16 elementthese models share incidence relations to the types themselves, one could say that 
 
 ## Injection Models of Model A
 
