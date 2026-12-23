@@ -57,12 +57,12 @@ An acceptable system of injections on Model A must arise from an index-2 subgrou
 
 The reason for this restriction is structural. Each information element $i \in I$ admits a decomposition into its associated monadic elements in $\mathcal{E}$, and any admissible injection must preserve this correspondence. Equivalently, for every function in $F_{MA}$, either the unsplit element $i$ or exactly one of its associated monadic refinements must be present, uniformly across all types.
 
-The other index-2 subgroups of $\mathbb{S}$ belong to the *general* dichotomies (which when intersected define the 'Temperament' tetrachotomy). They induce splittings hat cannot be reconciled with the monadic decomposition of the elements in $I$, so none of them s
+The other index-2 subgroups of $\mathbb{S}$ belong to the *general* dichotomies (which when intersected define the 'Temperament' tetrachotomy). They induce splittings hat cannot be reconciled with the monadic decomposition of the elements in $I$, so none of them satisfy this constraint.
 
 # Classification Proposal of the 'A-Models'
 
 $\text{A}[\mathbb{S}]$: Model defined by the full transitive $D_{4} \times \mathbb{Z}_{2}$ action on the set of 8 functions. Baseline Model A with the Informational Metabolism Elements (IMEs).  
-$\text{A}[\mathbb{S}/U_{1}]$: Model that is theoretical. Democratic/Aristocratic $\cong \mathbb{Z}_{2}^3$ serves as the basis here, which has a transitive action on the set of 8 functions.  
+$\text{A}[U_{1}]$: Model that is theoretical. Democratic/Aristocratic $\cong \mathbb{Z}_{2}^3$ serves as the basis here, which has a transitive action on the set of 8 functions.  
 $\text{A}[\mathbb{S}/U_{2}]$: Model deployed by the School of Systemic Socionics (SSS). The basis is Questim/Declatim $\cong D_{4}$ which acts transitively on the set of 8 functions.  
 $\text{A}[\mathbb{S}/U_{3}]$: Model deployed by the School of Classical Socionics (SCS) and School of Humanitarian Socionics (SHS) for Model G. The basis is Process/Result $\cong \mathbb{Z}_{2} \times \mathbb{Z}_{4}$ which acts transitively on the set of 8 functions.  
 $\text{A}[\mathbb{S}/U_{4}]$: Model that is theoretical. Positivist/Negativist $\cong D_{4}$ is the basis here, which acts transitively on the set of 8 functions.  
