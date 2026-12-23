@@ -44,7 +44,7 @@ An acceptable system of injections on Model V must arise from an index-2 subgrou
 
 The reason for this restriction is structural. Each mirror element $m \in M$ admits a decomposition into its associated monadic elements in $\mathcal{E}$, and any admissible injection must preserve this correspondence. Equivalently, for every function in $F$ either the unsplit element $m$ or exactly one of its associated monadic refinements must be present, uniformly across all types.
 
-Index-2 subgroups not associated with converse dichotomies (these are the *vector* dichotomies, which when intersected define the 'Challenge Response' tetrachotomy) fail to satisfy this condition, as they induce splittings that cannot be reconciled with the monadic decomposition of elements in $M$. Consequently, no other index-2 subgroup of $\mathbb{S}$ satisfies the uniform monadic-refinement constraint above.
+The other index-2 subgroups of $\mathbb{S}$ belong to the *vector* dichotomies (which when intersected define the 'Challenge Response' tetrachotomy). They induce splittings hat cannot be reconciled with the monadic decomposition of the elements in $M$, so none of them satisfy this constraint.
 
 ## Classification Proposal of the V-Models
 
