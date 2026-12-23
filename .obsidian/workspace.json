@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/Master Document.md",
+                "file": "content/Models/Classification of Models.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Master Document"
+              "title": "Classification of Models"
             }
           }
         ]
@@ -231,12 +231,12 @@
   },
   "active": "7b58d44ecb2b2e3b",
   "lastOpenFiles": [
+    "content/Master Document.md",
     "content/A Mathematical Glossary of the Socion.md",
     "content/A Glossary for Elemental Notation.md",
     "content/Models/Models-A-G/Mathematical Descriptions of Models A and G.md",
     "content/Models/Models-A-G/Model A Function Dichotomy Archive.md",
     "content/Models/Models-A-G/Energetic Dimensionality (ED) - A Proposal.md",
-    "content/Master Document.md",
     "content/Models/Model-V/A Mathematical Description of Model V.md",
     "content/Models/Model-V/Block (Information) Dichotomies - All Affine Structures.md",
     "content/Partition Spaces/Hexadecachotomies/Table of Proposed TIM Symbols.md",
