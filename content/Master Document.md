@@ -4131,7 +4131,7 @@ $$\begin{matrix} \text{Intertype Relations} & \text{Function Dichotomy} & \text{
 
 $$\begin{matrix} \text{Intertype Relations} & \text{Function Dichotomy} & \text{1st set} & \text{2nd set} \\ \\ \{ e,B,g,b \} & \text{External/Internal} & \{1,2,3,4\} & \{5,6,7,8\} \\ \{ e,g,d,x \} & \text{Stable/Unstable} & \{1,3,6,8\} & \{2,4,5,7\} \\ \{ e,g,s,S \} & \text{Opening/Closing} & \{ 1,3,5,7 \} & \{ 2,4,6,8 \} \\ \{ e,B,m,d \} & \text{Energetic/Informational} & \{ 1,2,5,6 \} & \{ 3,4,7,8 \} \\ \{ e,b,d,S \} & \text{Impressionable/Unimpressionable} & \{ 1,4,6,7 \} & \{ 2,3,5,8 \} \\ \{ e,B,S,x \} & \text{Tensioned/Relaxed} & \{ 1,2,7,8 \} & \{ 3,4,5,6 \} \\ \{ e,b,s,x \} & \text{Excitable/Inhibitable} & \{ 1,4,5,8 \} & \{ 2,3,6,7 \} \end{matrix}$$
 
-# References / Further Reading
+## References / Further Reading
 
 - https://drive.google.com/file/d/1ISFXjLIVkWtsh6nj0hswnDy6V-q59MDF/view
 - [[Intertype Relations/A Representation-Theoretic Framework for Intertype Relations in Socionics]]
@@ -4139,7 +4139,7 @@ $$\begin{matrix} \text{Intertype Relations} & \text{Function Dichotomy} & \text{
 - https://sedecology.blogspot.com/2020/07/the-presence-cube.html
 - https://varlawend.blogspot.com/2023/06/encyclopedia-of-model-g-and-model.html
 
-# See Also
+## See Also
 
 - [[Models/Models-A-G/Injections - Model A and Model G Charge Systems|Injections - Model A and Model G Charge Systems]]
 - [[Models/Models-A-G/Injections - Function Dichotomies to TIM Tetrachotomies|Injections - Function Dichotomies to TIM Tetrachotomies]]
@@ -4194,7 +4194,7 @@ $$\begin{matrix} \text{Intertype Relations} & \text{Function Dichotomy} & \text{
 ---
 
 ---
-## A Mathematical Description of Model V
+# A Mathematical Description of Model V
 ---
 
 
@@ -4266,9 +4266,9 @@ Each Model $\text{V}[C_{i}]$ below has two orbits. The action on each sheet is r
 - [[Dichotomy Table (Semidual Mirage HEF)]]
 - https://en.wikipedia.org/wiki/Bijection,_injection_and_surjection
 - [https://drive.google.com/file/d/1qbUsbxJyXBlsOIIcm96fJA9xfOorDA_4/view?usp=drivesdk](https://drive.google.com/file/d/1qbUsbxJyXBlsOIIcm96fJA9xfOorDA_4/view?usp=drivesdk "https://drive.google.com/file/d/1qbUsbxJyXBlsOIIcm96fJA9xfOorDA_4/view?usp=drivesdk")
-# Systems of Injections for Model V
 
 ---
+
 <a id="models-model-v-block-information-dichotomy-archive"></a>
 
 ## Block (Information) Dichotomy Archive
