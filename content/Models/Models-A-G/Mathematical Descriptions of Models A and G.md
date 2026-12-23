@@ -63,7 +63,14 @@ The other index-2 subgroups of $\mathbb{S}$ belong to the *general* dichotomies 
 
 Model $\text{A}[\mathbb{S}]$ is the baseline model A: $\mathbb{S} \cong D_{4} \times \mathbb{Z}_{2}$ acting transitively on the 8 functions, with the IMEs.
 
-Each $\text{A}[U]$
+Each $\text{A}[U_{i}]$ below has two orbits. The action on each sheet is regular.
+
+
+| Model |     |     |     |
+| ----- | --- | --- | --- |
+|       |     |     |     |
+|       |     |     |     |
+
 
 # Function Dichotomies
 ## Classical
