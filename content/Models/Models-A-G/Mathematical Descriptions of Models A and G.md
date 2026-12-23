@@ -32,7 +32,7 @@ On $F_\text{{MG}}$ alone this action is transitive. Model G as a whole is not. I
 
 $$u \cdot (f,X) = (u \cdot f, X), \quad u \in U, X \in \{ P, R \}$$
 
-This has two orbits, $F_\text{{MG}} \times {P}$ amd $F_{\text{R}}$
+This has two orbits, $F_\text{{MG}} \times {P}$ amd $F_{\text{MG}} \times R$. The selector dichotomy (Process/Result) chooses the sheet, and no element of $U$ moves between sheets.
 
 The set of functions is acted on by the index-2 subgroup of $\mathbb{S}$ that describes Process/Result, for which we'll denote $H$, and is isomorphic to $\mathbb{Z}_{2} \times \mathbb{Z}_{4}$. $H$ acts on functions in specific ways depending on the action applied, for a particular type $t \in T$.
 
