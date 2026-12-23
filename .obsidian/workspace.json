@@ -23,21 +23,8 @@
               "icon": "lucide-file",
               "title": "Master Document"
             }
-          },
-          {
-            "id": "6b0ed4f5f90939b4",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.16.2"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.16.2"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -242,7 +229,7 @@
       "enhanced-pdf-export:Export active Markdown to PDF": false
     }
   },
-  "active": "6b0ed4f5f90939b4",
+  "active": "7b58d44ecb2b2e3b",
   "lastOpenFiles": [
     "content/A Mathematical Glossary of the Socion.md",
     "content/A Glossary for Elemental Notation.md",
