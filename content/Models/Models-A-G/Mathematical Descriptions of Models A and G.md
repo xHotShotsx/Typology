@@ -28,7 +28,9 @@ of 16 signed elements, or 'charges', half of which occupy $F_\text{{MG}}$, depen
 
 The acting group is the index-2 subgroup $U \leq \mathbb{S}$ that preserves Process/Result, with $U \cong \mathbb{Z}_2 \times \mathbb{Z}_4$. It can be described by permutations such as $B=(1,2,3,4)(5,6,7,8)$ for an order-4 relation and $d = (1,6)(2,7)(3,8)(4,5)$ for an order 2 relation.
 
-On $F_\text{{MG}}$ alone this action is transitive. Model G as a whole is not. It needs oth the Process and the Result layouts to represent the Socion, so its underlying set is $F_\text{{MG}}$
+On $F_\text{{MG}}$ alone this action is transitive. Model G as a whole is not. It needs oth the Process and the Result layouts to represent the Socion, so its underlying set is $F_\text{{MG}} \times \{P,R\}$, with
+
+$$$$
 
 The set of functions is acted on by the index-2 subgroup of $\mathbb{S}$ that describes Process/Result, for which we'll denote $H$, and is isomorphic to $\mathbb{Z}_{2} \times \mathbb{Z}_{4}$. $H$ acts on functions in specific ways depending on the action applied, for a particular type $t \in T$.
 
