@@ -48,12 +48,12 @@ Index-2 subgroups not associated with converse dichotomies (these are the *vecto
 
 ## Classification Proposal of the 'V-Models'
 
-|       Model       |   Dichotomy preserved   |                 $U_i$                  |                           Use                           |
-| :---------------: | :---------------------: | :------------------------------------: | :-----------------------------------------------------: |
-| $\text{V}[C_{1}]$ | Democratic/Aristocratic |            $\mathbb{Z}_2^3$            |                       Theoretical                       |
-| $\text{V}[C_{2}]$ |    Questim/Declatim     |                $D_{4}$                 |                           SSS                           |
-| $\text{V}[C_{3}]$ |     Process/Result      | $\mathbb{Z}_{2} \times \mathbb{Z}_{4}$ | SCS; School of Humanitarian Socionics (SHS) for Model G |
-| $\text{V}[C_{4}]$ |  Positivist/Negativist  |                                        |                       Theoretical                       |
+|       Model       |   Dichotomy preserved   |                 $C_i$                  |                                 Use                                 |
+| :---------------: | :---------------------: | :------------------------------------: | :-----------------------------------------------------------------: |
+| $\text{V}[C_{1}]$ |   Irrational/Rational   |            $\mathbb{Z}_2^3$            |                             Theoretical                             |
+| $\text{V}[C_{2}]$ | Extroverted/Introverted |                $D_{4}$                 |                             Theoretical                             |
+| $\text{V}[C_{3}]$ |     Process/Result      | $\mathbb{Z}_{2} \times \mathbb{Z}_{4}$ | SCS for Model A; School of Humanitarian Socionics (SHS) for Model G |
+| $\text{V}[C_{4}]$ |  Positivist/Negativist  |                $D_{4}$                 |                             Theoretical                             |
 # Further Reading / References
 
 - [[Dichotomy Table (Semidual Mirage HEF)]]
