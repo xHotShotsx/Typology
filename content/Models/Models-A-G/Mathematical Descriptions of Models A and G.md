@@ -57,7 +57,7 @@ An acceptable system of injections on Model A must arise from an index-2 subgrou
 
 The reason for this restriction is structural. Each information element $i \in I$ admits a decomposition into its associated monadic elements in $\mathcal{E}$, and any admissible injection must preserve this correspondence. Equivalently, for every function in $F_{MA}$, either the unsplit element $i$ or exactly one of its associated monadic refinements must be present, uniformly across all types.
 
-The other index-2 subgroups of $\mathbb{S}$ belong to the *general*
+The other index-2 subgroups of $\mathbb{S}$ belong to the *general* dichotomies (which when intersected define the 'Temperament' tetrachotomy). They induce splittings hat cannot be reconciled with the monadic decomposition of the elements in $I$, so none of them s
 
 # Classification Proposal of the 'A-Models'
 
