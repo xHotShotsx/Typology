@@ -24,15 +24,13 @@ In Model G, we have a set $F_{MG}$ of 8 functions and a set
 
 $$\mathcal{E} = \{ \mathrm{Ne^+}, \mathrm{Si^-},  \mathrm{Fe^+}, \mathrm{Ti^-}, \mathrm{Fe^-}, \mathrm{Ti^+}, \mathrm{Se^-}, \mathrm{Ni^+}, \mathrm{Se^+}, \mathrm{Ni^-}, \mathrm{Te^+}, \mathrm{Fi^-}, \mathrm{Te^-}, \mathrm{Fi^+}, \mathrm{Ne^-}, \mathrm{Si^+} \}$$
 
-of 16 signed elements, or 'charges', half of which occupy $F_{MG}$, depending on whether a type is Process or Result.
+of 16 signed elements, or 'charges', half of which occupy $F_\text{{MG}}$, depending on whether a type is Process or Result.
 
 The acting group is the index-2 subgroup $U \leq \mathbb{S}$ that preserves Process/Result, with $U \cong \mathbb{Z}_2 \times \mathbb{Z}_4$. It can be described by permutations such as $B=(1,2,3,4)(5,6,7,8)$ for an order-4 relation and $d = (1,6)(2,7)(3,8)(4,5)$ for an order 2 relation.
 
 The set of functions is acted on by the index-2 subgroup of $\mathbb{S}$ that describes Process/Result, for which we'll denote $H$, and is isomorphic to $\mathbb{Z}_{2} \times \mathbb{Z}_{4}$. $H$ acts on functions in specific ways depending on the action applied, for a particular type $t \in T$.
 
-Like with $\mathbb{S}$, $H$ can be described by certain permutations such as $B = (1,2,3,4)(5,6,7,8)$ for order 4 relationships and $d = (1,6)(2,7)(3,8)(4,5)$ for order 2 relationships. From these generators, it follows directly that this permutation group is isomorphic to $\mathbb{Z}_{2} \times \mathbb{Z}_{4}$, that acts on 8 points, and hence Model G realises the transitive permutation group $8T_{2}$, when restricted to a single orbit.
-
-Since Model-G does not model all elements of the full Socion for a type $t \in T$, the construction of Model G layouts for both process and result types, for which we'll denote $P$ and $R$, respectively, are needed to represent all information in the Socion. Thus, Model-G can be formally understood as $F_{MG} \times \{ P, R \}$ with $H$ acting on $F_{MG}$, the selector dichotomy (Process/Result) acting on $\{ P, R \}$ and no group action mixing the two.
+On $F_
 
 ## Alternate Interpretations of Model A (Systems of Injections)
 
