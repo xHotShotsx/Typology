@@ -30,7 +30,9 @@ The acting group is the index-2 subgroup $U \leq \mathbb{S}$ that preserves Proc
 
 On $F_\text{{MG}}$ alone this action is transitive. Model G as a whole is not. It needs oth the Process and the Result layouts to represent the Socion, so its underlying set is $F_\text{{MG}} \times \{P,R\}$, with
 
-$$u \cdot (f,X) = (u \cdot f, X), \quad fflf$$
+$$u \cdot (f,X) = (u \cdot f, X), \quad u \in U, X \in \{ P, R \}$$
+
+This has two orbits, $F_\text{M,G}}
 
 The set of functions is acted on by the index-2 subgroup of $\mathbb{S}$ that describes Process/Result, for which we'll denote $H$, and is isomorphic to $\mathbb{Z}_{2} \times \mathbb{Z}_{4}$. $H$ acts on functions in specific ways depending on the action applied, for a particular type $t \in T$.
 
