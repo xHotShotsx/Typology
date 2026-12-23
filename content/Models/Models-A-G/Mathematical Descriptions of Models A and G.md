@@ -47,7 +47,7 @@ The set $I$ is sometimes replaced by the set $E$, and the acting group is then n
 
 For example, the School of Classical Socionics (SCS) uses the Process/Result subgroup, so $U \cong \mathbb{Z}_{2} \times \mathbb{Z}_{4}$, so in this respect its Model A has the same group structure as Model G. The School of Systemic Socionics (SSS) uses the Questim/Declatim subgroup, $U \cong D_4$.
 
-Transitivity on 16 poi
+Transitivity on 16 points returns only if an element of $\mathbb{S} \backslash U$, which swaps the sheets
 
 **Note:** Since the 16 elements in these models have the same incidence structure as the 16 types, the two can be identified: one could equally say that the leading function of an ILE is occupied not by Ne⁺, but by ILE.
 
