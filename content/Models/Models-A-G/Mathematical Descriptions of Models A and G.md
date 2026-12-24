@@ -28,7 +28,7 @@ of 16 signed (monadic) elements, or 'charges'. Eight elements occupy the functio
 
 The acting group is the index-2 subgroup $U \leq \mathbb{S}$ that preserves Process/Result, with $U \cong \mathbb{Z}_2 \times \mathbb{Z}_4$. It can be described by permutations such as $B=(1,2,3,4)(5,6,7,8)$ for an order-4 relation and $d = (1,6)(2,7)(3,8)(4,5)$ for an order 2 relation.
 
-On $F_\text{{MG}}$ alone this action is transitive. Model G as a whole is not. It needs both the Process and the Result layouts to represent the Socion, so its underlying set is $F_\text{{MG}} \times \{P,R\}$, with
+The induced action on $F_\text{{MG}}$ is transitive. Model G as a whole is not. Both t to represent the Socion, so its underlying set is $F_\text{{MG}} \times \{P,R\}$, with
 
 $$u \cdot (f,X) = (u \cdot f, X), \quad u \in U, X \in \{ P, R \}$$
 
