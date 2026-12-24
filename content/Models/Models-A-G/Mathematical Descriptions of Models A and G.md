@@ -45,7 +45,7 @@ For example, the School of Classical Socionics (SCS) uses the Process/Result sub
 
 Transitivity on the 16-point construction can be recovered by extending the action to include an element of $\mathbb{S} \backslash U$ that interchanges the two sheets. The acting group is then extended from $U$ to the full group $\mathbb{S}$.
 
-**Note:** Since the sixteen elements in these models share the same incidence structure as the 16 types, the two sets can be identified: one could equally say that the leading function of an ILE is occupied not by Ne⁺, but by ILE.
+**Note:** Since the sixteen elements in these models share the same incidence structure as the 16 types, the two sets can be identified. Consequently, one could equally say that the leading function of an ILE is occupied not by Ne⁺, but by ILE itself.
 
 ## What counts as an acceptable system of injections?
 
