@@ -34,8 +34,6 @@ $$u \cdot (f,X) = (u \cdot f, X), \quad u \in U, X \in \{ P, R \}$$
 
 The resulting action has two orbits, $F_\text{{MG}} \times {P}$ and $F_{\text{MG}} \times R$. The selector dichotomy (Process/Result) chooses the sheet, and no element of $U$ moves between sheets.
 
-Therefore, the acting group of Model G is the index-2 subgroup $U \leq \mathbb{S}$, which acts intransitively on the complete sixteen-point construction, producing two orbits corresponding to the Process and Result configurations.
-
 ## Injection Models of Model A
 
 The set $I$ is sometimes replaced by the set $\mathcal{E}$, and the acting group is then no longer $S$ but an index-2 subgroup $U$. The same structure follows:
