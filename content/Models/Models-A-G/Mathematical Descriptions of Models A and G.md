@@ -32,7 +32,7 @@ The induced action on $F_\text{{MG}}$ is transitive. Model G as a whole is not. 
 
 $$u \cdot (f,X) = (u \cdot f, X), \quad u \in U, X \in \{ P, R \}$$
 
-The resulting action has two orbits, $F_\text{{MG}} \times \{P\}$ and $F_{\text{MG}} \times \$. The selector dichotomy (Process/Result) chooses the sheet, and no element of $U$ moves between sheets.
+The resulting action has two orbits, $F_\text{{MG}} \times \{P\}$ and $F_{\text{MG}} \times \{R\}$. The selector dichotomy (Process/Result) chooses the sheet, and no element of $U$ moves between sheets.
 
 ## Injection Models of Model A
 
