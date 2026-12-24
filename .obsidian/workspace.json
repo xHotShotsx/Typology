@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/Models/Models-A-G/Mathematical Descriptions of Models A and G.md",
+                "file": "content/Master Document.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Mathematical Descriptions of Models A and G"
+              "title": "Master Document"
             }
           }
         ]
@@ -231,11 +231,11 @@
   },
   "active": "7b58d44ecb2b2e3b",
   "lastOpenFiles": [
+    "content/Models/Models-A-G/Mathematical Descriptions of Models A and G.md",
     "content/Models/Classification of Models.md",
     "content/Master Document.md",
     "content/A Mathematical Glossary of the Socion.md",
     "content/A Glossary for Elemental Notation.md",
-    "content/Models/Models-A-G/Mathematical Descriptions of Models A and G.md",
     "content/Models/Models-A-G/Model A Function Dichotomy Archive.md",
     "content/Models/Models-A-G/Energetic Dimensionality (ED) - A Proposal.md",
     "content/Models/Model-V/A Mathematical Description of Model V.md",
