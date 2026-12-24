@@ -51,7 +51,7 @@ Transitivity on the 16-point construction can be recovered by extending the acti
 
 An acceptable system of injections on Model A must arise from an index-2 subgroup of $\mathbb{S}$ corresponding to a _supralocal_ dichotomy. These include Democratic/Aristocratic, Questim/Declatim, Process/Result, and Positivist/Negativist.
 
-The reason for this restriction is structural. Each information element $i \in I$ admits a decomposition into its associated monadic elements in $\mathcal{E}$, and any admissible injection must preserve this correspondence. Equivalently, for every function in $F_{\text{MA}}$, the corresponding information element mus
+The reason for this restriction is structural. Each information element $i \in I$ admits a decomposition into its associated monadic elements in $\mathcal{E}$, and any admissible injection must preserve this correspondence. Equivalently, for every function in $F_{\text{MA}}$, the corresponding information element must be represented either by the unsplit element $i$ or by exactly one of its associated monadic refinements. This selection must be consistent with the incidence structure across all types.
 
 The other index-2 subgroups of $\mathbb{S}$ belong to the *general* dichotomies (which when intersected define the 'Temperament' tetrachotomy). They induce splittings that cannot be reconciled with the monadic decomposition of the elements in $I$, so none of them satisfy this constraint.
 
