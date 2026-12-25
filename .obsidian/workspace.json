@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/Master Document.md",
+                "file": "content/Partition Spaces/Dichotomies/Tencer-Minaev/Dichotomy Table (Tencer-Minaev).md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Master Document"
+              "title": "Dichotomy Table (Tencer-Minaev)"
             }
           }
         ],
@@ -249,9 +249,9 @@
   },
   "active": "02f95cb2246150dd",
   "lastOpenFiles": [
+    "content/Master Document.md",
     "content/Models/Models-A-G/Mathematical Descriptions of Models A and G.md",
     "content/Models/Models-A-G/A Potential Third Dimensionality Metric for Model-A.md",
-    "content/Master Document.md",
     "content/Models/Classification of Models.md",
     "content/A Mathematical Glossary of the Socion.md",
     "content/A Glossary for Elemental Notation.md",
