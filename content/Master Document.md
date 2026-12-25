@@ -4142,6 +4142,7 @@ $$\begin{matrix} \text{Intertype Relations} & \text{Function Dichotomy} & \text{
 - [[Models/Models-A-G/Injections - Model A and Model G Charge Systems|Injections - Model A and Model G Charge Systems]]
 - [[Models/Models-A-G/Injections - Function Dichotomies to TIM Tetrachotomies|Injections - Function Dichotomies to TIM Tetrachotomies]]
 - [[Models/Models-A-G/Element (Information) Dichotomies|Element (Information) Dichotomies]]
+- [[content/Partition Spaces/Dichotomies/TIM Dichotomy Index|TIM Dichotomy Index]]
 
 
 ---
