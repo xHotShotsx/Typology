@@ -95,6 +95,7 @@ $$\begin{matrix} \text{Intertype Relations} & \text{Function Dichotomy} & \text{
 - https://people.maths.bris.ac.uk/~matyd/GroupNames/T31.html
 - https://sedecology.blogspot.com/2020/07/the-presence-cube.html
 - https://varlawend.blogspot.com/2023/06/encyclopedia-of-model-g-and-model.html
+- https://docs.google.com/document/d/1Qn8X3vOp2TJAo-RSwtYsFhsKsE6ATPJrnHYHFt3ZZ6o/edit?tab=t.0#heading=h.1vmsoe7mj6yf
 
 # See Also
 

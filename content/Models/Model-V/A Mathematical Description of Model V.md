@@ -64,3 +64,4 @@ Each Model $\text{V}[C_{i}]$ below has two orbits. The action on each sheet is r
 - [[Dichotomy Table (Semidual Mirage HEF)]]
 - https://en.wikipedia.org/wiki/Bijection,_injection_and_surjection
 - [https://drive.google.com/file/d/1qbUsbxJyXBlsOIIcm96fJA9xfOorDA_4/view?usp=drivesdk](https://drive.google.com/file/d/1qbUsbxJyXBlsOIIcm96fJA9xfOorDA_4/view?usp=drivesdk "https://drive.google.com/file/d/1qbUsbxJyXBlsOIIcm96fJA9xfOorDA_4/view?usp=drivesdk")
+- [[content/Partition Spaces/Dichotomies/Tencer-Minaev/Dichotomy Table (Tencer-Minaev)|Dichotomy Table (Tencer-Minaev)]]
