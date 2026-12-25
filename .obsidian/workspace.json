@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/Models/Models-A-G/Mathematical Descriptions of Models A and G.md",
+                "file": "content/Master Document.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Mathematical Descriptions of Models A and G"
+              "title": "Master Document"
             }
           },
           {
@@ -248,14 +248,16 @@
   },
   "active": "7b58d44ecb2b2e3b",
   "lastOpenFiles": [
+    "content/Models/Models-A-G/Mathematical Descriptions of Models A and G.md",
+    "content/Intertype Relations/A Representation-Theoretic Framework for Intertype Relations in Socionics.md",
+    "content/Models/Model-V/A Mathematical Description of Model V.md",
+    "content/Models/Model-V/Block (Information) Dichotomy Archive.md",
     "content/Models/Models-A-G/Injections - Function Dichotomies to TIM Tetrachotomies.md",
     "content/Models/Models-A-G/Injections - Model A and Model G Charge Systems.md",
     "content/Models/Models-A-G/Model A Function Dichotomy Archive.md",
     "content/Models/Models-A-G/A Potential Third Dimensionality Metric for Model-A.md",
-    "content/Models/Model-V/A Mathematical Description of Model V.md",
     "content/Master Document.md",
     "content/Partition Spaces/Dichotomies/Tencer-Minaev/Dichotomy Table (Tencer-Minaev).md",
-    "content/Models/Models-A-G/Mathematical Descriptions of Models A and G.md",
     "content/Models/Classification of Models.md",
     "content/A Mathematical Glossary of the Socion.md",
     "content/A Glossary for Elemental Notation.md",
@@ -268,14 +270,12 @@
     "content/Models/Model-W/Function Dichotomies (Model-W).md",
     "content/Models/Model-W/Model-W Tencer-Minaev Key.md",
     "content/Models/Models-A-G/Element (Information) Dichotomies - All Affine Structures.md",
-    "content/Intertype Relations/A Representation-Theoretic Framework for Intertype Relations in Socionics.md",
     "content/Intertype Relations/Applying Churiumov's Algebra to the Tencer-Minaev Space.md",
     "content/Models/Models-A-G/Element (Information) Dichotomies.md",
     "().md",
     "quartz/styles/custom.scss~",
     "content/Models/Models-A-G/Element (Information) Dichotomy Archive.md",
     "quartz/styles/4913",
-    "content/Partition Spaces/Socion Division Hierarchy.md",
     "package.json",
     "package-lock.json",
     "Pasted image 20260303231426.png",
