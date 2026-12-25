@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/Master Document.md",
+                "file": "content/Models/Model-V/A Mathematical Description of Model V.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Master Document"
+              "title": "A Mathematical Description of Model V"
             }
           },
           {
@@ -41,8 +41,7 @@
               "title": "Dichotomy Table (Tencer-Minaev)"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -247,9 +246,10 @@
       "enhanced-pdf-export:Export active Markdown to PDF": false
     }
   },
-  "active": "02f95cb2246150dd",
+  "active": "7b58d44ecb2b2e3b",
   "lastOpenFiles": [
     "content/Master Document.md",
+    "content/Partition Spaces/Dichotomies/Tencer-Minaev/Dichotomy Table (Tencer-Minaev).md",
     "content/Models/Models-A-G/Mathematical Descriptions of Models A and G.md",
     "content/Models/Models-A-G/A Potential Third Dimensionality Metric for Model-A.md",
     "content/Models/Classification of Models.md",
@@ -276,7 +276,6 @@
     "content/Models/Models-A-G/Injections - Model A and Model G Charge Systems.md",
     "quartz/styles/4913",
     "content/Partition Spaces/Socion Division Hierarchy.md",
-    "content/Models/Models-A-G/All Model A Affine Structures.md",
     "package.json",
     "package-lock.json",
     "Pasted image 20260303231426.png",
